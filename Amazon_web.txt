@@ -1,0 +1,8 @@
+CDN- Content Delivery Network
+
+it connect us(our location) with nearest server so that we can take data
+
+
+rem= root em
+comparative to root, the size is set
+to make website responsive
